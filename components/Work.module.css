@@ -1,0 +1,129 @@
+.panel {
+  --u: calc(100vw / 1440);
+  margin: calc(15 * var(--u)) calc(15 * var(--u)) 0;
+  background: var(--page);
+  border: 1px solid rgba(14, 20, 38, 0.08);
+  border-radius: calc(30 * var(--u));
+  padding: calc(72 * var(--u)) calc(66 * var(--u)) calc(72 * var(--u));
+  color: var(--ink);
+}
+
+.head {
+  max-width: calc(720 * var(--u));
+  margin-bottom: calc(48 * var(--u));
+}
+
+.label {
+  margin: 0 0 calc(12 * var(--u));
+  font-size: calc(13 * var(--u));
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--signal);
+}
+
+.head h2 {
+  margin: 0 0 calc(14 * var(--u));
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: calc(48 * var(--u));
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.sub {
+  margin: 0;
+  color: var(--muted);
+  font-size: calc(18 * var(--u));
+  line-height: 1.5;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: calc(24 * var(--u));
+}
+
+.card {
+  background: #fff;
+  border: 1px solid rgba(14, 20, 38, 0.1);
+  border-radius: calc(20 * var(--u));
+  padding: calc(28 * var(--u));
+}
+
+.metric {
+  margin: 0 0 calc(16 * var(--u));
+  display: inline-block;
+  background: var(--senal-tinte);
+  color: var(--senal);
+  font-family: var(--font-display), "Big Shoulders", sans-serif;
+  text-transform: uppercase;
+  padding: calc(6 * var(--u)) calc(12 * var(--u));
+  border-radius: calc(8 * var(--u));
+  font-size: calc(22 * var(--u));
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.card h3 {
+  margin: 0 0 calc(8 * var(--u));
+  font-size: calc(24 * var(--u));
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.client {
+  margin: 0 0 calc(14 * var(--u));
+  font-size: calc(14 * var(--u));
+  color: var(--muted);
+}
+
+.body {
+  margin: 0 0 calc(20 * var(--u));
+  font-size: calc(15 * var(--u));
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.points {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: calc(10 * var(--u));
+}
+
+.points li {
+  display: flex;
+  justify-content: space-between;
+  gap: calc(12 * var(--u));
+  padding-top: calc(10 * var(--u));
+  border-top: 1px solid rgba(14, 20, 38, 0.08);
+  font-size: calc(14 * var(--u));
+}
+
+.points span {
+  color: var(--muted);
+}
+
+.points strong {
+  font-weight: 600;
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .panel {
+    --u: min(calc(100vw / 390), 1.5px);
+    margin: calc(8 * var(--u)) calc(6 * var(--u)) 0;
+    border-radius: calc(24 * var(--u));
+    padding: calc(46 * var(--u)) calc(20 * var(--u));
+  }
+
+  .head h2 {
+    font-size: calc(34 * var(--u));
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

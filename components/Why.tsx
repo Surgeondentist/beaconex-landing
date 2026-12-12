@@ -2,24 +2,21 @@ import { siteConfig } from "@/lib/site";
 import styles from "./Why.module.css";
 
 export default function Why() {
-  const { whyIntro, whyPoints, stats, techTags, legalName, location } =
-    siteConfig;
+  const { whyIntro, whyPoints, about, locationLine } = siteConfig;
 
   return (
-    <section id="nosotros" className={`section ${styles.section}`}>
-      <div className={`container ${styles.grid}`}>
+    <section id="nosotros" className={styles.panel}>
+      <div className={styles.grid}>
         <div>
           <p className={styles.label}>{whyIntro.label}</p>
-          <h2 className={`font-display ${styles.title}`}>{whyIntro.title}</h2>
+          <h2 className={styles.title}>{whyIntro.title}</h2>
           <p className={styles.sub}>{whyIntro.sub}</p>
           <ul className={styles.points}>
             {whyPoints.map((point) => (
               <li key={point.title} className={styles.point}>
-                <span className={styles.check} aria-hidden="true">
-                  ✓
-                </span>
                 <div>
-                  <h3 className={styles.pointTitle}>{point.title}</h3>
+                  <p className={styles.pointEyebrow}>{point.title}</p>
+                  <h3 className={styles.pointTitle}>{point.highlight}</h3>
                   <p className={styles.pointBody}>{point.body}</p>
                 </div>
               </li>
@@ -27,22 +24,11 @@ export default function Why() {
           </ul>
         </div>
 
-        <aside className={styles.panel} aria-label="Datos de Beaconex">
-          <h3 className={`font-display ${styles.panelTitle}`}>{legalName}</h3>
-          <p className={styles.panelSub}>{location}</p>
-          <div className={styles.stats}>
-            {stats.map((stat) => (
-              <div key={stat.label} className={styles.stat}>
-                <p className={`font-display ${styles.statValue}`}>{stat.value}</p>
-                <p className={styles.statLabel}>{stat.label}</p>
-              </div>
-            ))}
-          </div>
-          <ul className={styles.tags}>
-            {techTags.map((tag) => (
-              <li key={tag}>{tag}</li>
-            ))}
-          </ul>
+        <aside className={styles.aside} aria-label="Sobre Beaconex">
+          <h3 className={styles.panelTitle}>{about.title}</h3>
+          <p className={styles.panelSub}>{about.body}</p>
+          <p className={styles.panelDetail}>{about.detail}</p>
+          <p className={styles.location}>{locationLine}</p>
         </aside>
       </div>
     </section>

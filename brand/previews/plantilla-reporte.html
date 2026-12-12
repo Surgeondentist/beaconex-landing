@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@700&family=Instrument+Sans:wght@400;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;background:transparent;font-family:"Instrument Sans",system-ui,sans-serif;color:#06061A}
+  .page{max-width:620px;margin:0 auto;background:#fff;border:1px solid #D9E0EF;border-radius:4px;overflow:hidden}
+  .band{background:#06061A;display:flex;align-items:center;gap:12px;padding:14px 22px}
+  .bx{width:30px;height:30px;border-radius:4px;background:#0C1422;display:flex;align-items:center;justify-content:center;font:700 20px/1 "Big Shoulders",sans-serif;letter-spacing:-.02em}
+  .bx b{color:#0066FF}.bx i{font-style:normal;color:#C8D2E1}
+  .doc{font:500 11px/1 "Geist Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#C8D2E1}
+  .meta{margin-left:auto;font:400 10px/1.4 "Geist Mono",monospace;color:#C8D2E1;text-align:right}
+  .in{padding:24px 28px 18px}
+  h1{font:700 40px/.95 "Big Shoulders",sans-serif;text-transform:uppercase;margin:0 0 6px}
+  .sub{font-size:14px;color:#4A5468;margin:0 0 20px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:22px}
+  .st{border:1px solid #D9E0EF;border-radius:12px;padding:12px 14px}
+  .num{font:700 34px/1 "Big Shoulders",sans-serif}
+  .num mark{background:#FFC83D;color:#06061A;padding:0 4px}
+  .lab{font:500 10px/1.3 "Geist Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#4A5468;margin-top:6px}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th{font:500 10px/1 "Geist Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#4A5468;text-align:left;background:#F4F6FB;padding:9px 8px}
+  td{padding:10px 8px;border-bottom:1px solid #D9E0EF;vertical-align:top}
+  td.n{font-family:"Geist Mono",monospace;text-align:right;white-space:nowrap}
+  th.n{text-align:right}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:999px;margin-right:6px}
+  .foot{display:flex;justify-content:space-between;padding:12px 28px;border-top:1px solid #D9E0EF;font:400 9px/1 "Geist Mono",monospace;color:#4A5468}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="band">
+    <div class="bx"><b>B</b><i>X</i></div>
+    <div class="doc">Mapa de Señales · Diagnóstico</div>
+    <div class="meta">Cliente de ejemplo S.A.S.<br>12 dic 2026 · v1.0</div>
+  </div>
+  <div class="in">
+    <h1>Tres frenos que cuestan 41 horas al mes</h1>
+    <p class="sub">Ordenados por impacto anual. Cada arreglo tiene precio fijo; puedes contratar uno, varios o ninguno.</p>
+    <div class="stats">
+      <div class="st"><div class="num"><mark>$18,6 M</mark></div><div class="lab">Impacto anual estimado</div></div>
+      <div class="st"><div class="num">41 h</div><div class="lab">Horas manuales / mes</div></div>
+      <div class="st"><div class="num">3</div><div class="lab">Arreglos priorizados</div></div>
+    </div>
+    <table>
+      <thead><tr><th>#</th><th>Freno</th><th class="n">Horas/mes</th><th class="n">Impacto anual</th><th class="n">Precio fijo</th><th>Prioridad</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Pedidos de WhatsApp redigitados en el ERP</td><td class="n">22</td><td class="n">$9.900.000</td><td class="n">$2.400.000</td><td><span class="dot" style="background:#D23B40"></span>Alta</td></tr>
+        <tr><td>2</td><td>Inventario del sitio desalineado con caja</td><td class="n">12</td><td class="n">$5.400.000</td><td class="n">$3.900.000</td><td><span class="dot" style="background:#0066FF"></span>Media</td></tr>
+        <tr><td>3</td><td>Cotizaciones armadas a mano en Excel</td><td class="n">7</td><td class="n">$3.300.000</td><td class="n">$1.900.000</td><td><span class="dot" style="background:#0E8A66"></span>Rápida</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="foot"><span>Beaconex S.A.S. · beaconex-solutions.com</span><span>Página 1 de 6</span></div>
+</div>
+</body>
+</html>

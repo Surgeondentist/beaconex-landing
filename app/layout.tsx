@@ -27,11 +27,11 @@ const siteUrl =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Beaconex — Soluciones Tecnológicas",
+    default: "Beaconex — Menos fricción. Más resultados.",
     template: "%s · Beaconex",
   },
   description:
-    "Desarrollo de software, transformación digital, consultoría Shopify, ciberseguridad y automatización con IA para empresas en crecimiento.",
+    "Encontramos el trabajo manual que se come tu semana, lo ordenamos por horas recuperadas y lo arreglamos a precio fijo. Diagnóstico, sitios, automatización e IA para pymes desde Medellín.",
   alternates: {
     canonical: "https://www.beaconex-solutions.com",
   },
@@ -40,13 +40,15 @@ export const metadata: Metadata = {
     locale: "es_CO",
     url: "https://www.beaconex-solutions.com",
     siteName: "Beaconex",
-    title: "Beaconex — Soluciones Tecnológicas",
-    description: "Construimos la tecnología que tu negocio necesita.",
+    title: "Beaconex — Menos fricción. Más resultados.",
+    description:
+      "Diagnóstico priorizado, arreglos a precio fijo, sitios y automatización e IA para pymes.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Beaconex — Soluciones Tecnológicas",
-    description: "Construimos la tecnología que tu negocio necesita.",
+    title: "Beaconex — Menos fricción. Más resultados.",
+    description:
+      "Diagnóstico priorizado, arreglos a precio fijo, sitios y automatización e IA para pymes.",
   },
 };
 

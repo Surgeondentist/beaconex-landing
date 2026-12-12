@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { siteConfig } from "@/lib/site";
+import { BrandLockup } from "@/components/BrandMark";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
@@ -7,21 +7,23 @@ export default function Footer() {
 
   return (
     <footer className={styles.footer}>
-      <div className={`container ${styles.inner}`}>
-        <div className={styles.brand}>
-          <Image
-            src="/branding/Beaconex_BX_Transparent_600.png"
-            alt="Beaconex"
-            width={56}
-            height={56}
-            className={styles.logoIcon}
-          />
-          <p className={`font-display ${styles.logoText}`}>Beaconex</p>
-        </div>
-        <p className={styles.meta}>{siteConfig.location}</p>
+      <div className={styles.inner}>
+        <a href="#inicio" className={styles.brand}>
+          <BrandLockup size={30} />
+        </a>
+        <p className={styles.tagline}>{siteConfig.tagline}</p>
+        <p className={styles.meta}>{siteConfig.locationLine}</p>
         <p>
           <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
         </p>
+        <nav className={styles.links} aria-label="Pie">
+          {siteConfig.navLinks.map((link) => (
+            <a key={link.href} href={link.href}>
+              {link.label}
+            </a>
+          ))}
+          <a href="#faq">Preguntas</a>
+        </nav>
         <p className={styles.copy}>
           © {year} {siteConfig.legalName}. Todos los derechos reservados.
         </p>

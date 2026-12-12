@@ -67,12 +67,11 @@ function ContactForm() {
   );
 
   return (
-    <section id="contacto" className={styles.section}>
-      <div className={styles.glow} aria-hidden="true" />
-      <div className={`container ${styles.grid}`}>
+    <section id="contacto" className={styles.panel}>
+      <div className={styles.grid}>
         <div className={styles.intro}>
           <p className={styles.label}>{contactIntro.label}</p>
-          <h2 className={`font-display ${styles.title}`}>
+          <h2 className={styles.title}>
             <span>{contactIntro.titleLine1}</span>
             <span className={styles.titleAccent}>{contactIntro.titleLine2}</span>
           </h2>
@@ -152,13 +151,13 @@ function ContactForm() {
                   value={servicio}
                   onChange={(event) => setServicio(event.target.value)}
                 >
-                  <option value="">Elige un paquete</option>
+                  <option value="">Elige por dónde empezar</option>
                   {services.map((service) => (
                     <option key={service.id} value={service.id}>
                       {service.titleLines.join(" ")}
                     </option>
                   ))}
-                  <option value="otro">Otro / Aún no lo sé</option>
+                  <option value="otro">Llamada gratis / Aún no lo sé</option>
                 </select>
               </div>
 
@@ -196,7 +195,7 @@ function ContactForm() {
 
 export default function Contact() {
   return (
-    <Suspense fallback={<section id="contacto" className={styles.section} />}>
+    <Suspense fallback={<section id="contacto" className={styles.panel} />}>
       <ContactForm />
     </Suspense>
   );
